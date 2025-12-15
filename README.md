@@ -1,22 +1,22 @@
-Fake Review Detector 🤖
-ML model that detects fake product reviews with 89% accuracy.
+# Fake Review Detector
 
-Live Demo: https://huggingface.co/spaces/theekaka/fake_review_detector
+> AI model that spots fake product reviews • 89% accuracy • Live demo
 
-What It Does
-Analyzes review text using TF-IDF + Logistic Regression
+**🔗 Live Demo:** https://huggingface.co/spaces/theekaka/fake_review_detector  
 
-Classifies as Real ✅ or Fake 🚨
+## Overview
+A machine learning model that analyzes product reviews and classifies them as **Real ✅** or **Fake 🚨**. Built with Python, Scikit-learn, and deployed with Gradio on Hugging Face.
 
-Simple web interface with Gradio
+## Features
+- **89% accuracy** on balanced test data
+- **Real-time predictions** via web interface
+- **TF-IDF + Logistic Regression** pipeline
+- **40K+ reviews** training data
 
-Tech
-Python Scikit-learn Gradio Hugging Face
 
-Results
-Accuracy: 89%
-
-Data: 40K Amazon reviews
-
-Deployed: Hugging Face Spaces
+## Tech Stack
+- **Python** – Core language
+- **Scikit-learn** – ML algorithms (TF-IDF, Logistic Regression)
+- **Gradio** – Web interface
+- **Hugging Face** – Deployment
 
